@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-28T17:52:34Z",
-  "seq": 166,
+  "issued": "2026-11-28T17:52:56Z",
+  "seq": 167,
   "latest": {
     "launcher": "4.43",
-    "client": "4.42"
+    "client": "4.43"
   },
   "notes": "iOS 26: the keyboard no longer shrinks the game view",
   "assets": {
