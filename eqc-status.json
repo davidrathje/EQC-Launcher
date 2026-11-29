@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-29T22:39:03Z",
-  "seq": 173,
+  "issued": "2026-11-29T22:39:23Z",
+  "seq": 174,
   "latest": {
     "launcher": "4.47",
-    "client": "4.45"
+    "client": "4.47"
   },
   "notes": "Call of the Hero without line of sight, Eye of Zomm view, non-blocking rez question, safer key activation, faces on BC phones",
   "assets": {
