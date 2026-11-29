@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-28T17:52:56Z",
-  "seq": 167,
+  "issued": "2026-11-29T09:30:52Z",
+  "seq": 168,
   "latest": {
-    "launcher": "4.43",
+    "launcher": "4.44",
     "client": "4.43"
   },
-  "notes": "iOS 26: the keyboard no longer shrinks the game view",
+  "notes": "Zone names at zone lines on the maps; camp goes on to character select when the zone server never closes the link; feign-death stand shown; Treasure Chest name and plate.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.43/EQC-4.43.apk",
-      "sha256": "e9768e4b0d3d0250c60b80a98f7d19c17d7b3a28762f58dec78880d63080bfe1",
-      "size": 38269577
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.44/EQC-4.44.apk",
+      "sha256": "fcfbe4fda3192a49796a6936bfd5103b96125d28cfb25622fab1d150af76359b",
+      "size": 38338121
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.43/EQC-Launcher-Setup-4.43.exe",
-      "sha256": "6321fc86558d420bd5096925d67bf9419f34fea8ee8de7816d02dcdf7fc2eaf8",
-      "size": 44425639
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.44/EQC-Launcher-Setup-4.44.exe",
+      "sha256": "69c8c384ff7626d9cbddadf911f00a771317ec92cdc9dd08d9f98856e1f0bdf6",
+      "size": 44446469
     }
   },
   "minVersions": {
