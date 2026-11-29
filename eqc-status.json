@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-29T15:35:08Z",
-  "seq": 170,
+  "issued": "2026-11-29T15:35:30Z",
+  "seq": 171,
   "latest": {
     "launcher": "4.45",
-    "client": "4.44"
+    "client": "4.45"
   },
   "notes": "Touch: double tap uses an item's effect while another item is on the cursor",
   "assets": {
