@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-29T09:31:18Z",
-  "seq": 169,
+  "issued": "2026-11-29T15:35:08Z",
+  "seq": 170,
   "latest": {
-    "launcher": "4.44",
+    "launcher": "4.45",
     "client": "4.44"
   },
-  "notes": "Zone names at zone lines on the maps; camp goes on to character select when the zone server never closes the link; feign-death stand shown; Treasure Chest name and plate.",
+  "notes": "Touch: double tap uses an item's effect while another item is on the cursor",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.44/EQC-4.44.apk",
-      "sha256": "fcfbe4fda3192a49796a6936bfd5103b96125d28cfb25622fab1d150af76359b",
-      "size": 38338121
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.45/EQC-4.45.apk",
+      "sha256": "7c8173b75db6fb3364cb2669adbed27b1fe6cc1124e7950762dbc0d491ed5cd9",
+      "size": 38338457
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.44/EQC-Launcher-Setup-4.44.exe",
-      "sha256": "69c8c384ff7626d9cbddadf911f00a771317ec92cdc9dd08d9f98856e1f0bdf6",
-      "size": 44446469
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.45/EQC-Launcher-Setup-4.45.exe",
+      "sha256": "666041b1edb11e3510844dee243298f1b6f238d187036c6f946da1154d165484",
+      "size": 44444207
     }
   },
   "minVersions": {
