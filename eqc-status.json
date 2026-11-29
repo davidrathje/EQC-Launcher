@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-29T23:50:58Z",
-  "seq": 177,
+  "issued": "2026-11-29T23:51:17Z",
+  "seq": 178,
   "latest": {
     "launcher": "4.49",
-    "client": "4.48"
+    "client": "4.49"
   },
   "notes": "Android: the log in Android/data/se.rathje.eqc/files/logs",
   "assets": {
