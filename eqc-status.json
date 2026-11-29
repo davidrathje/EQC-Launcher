@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-29T23:06:43Z",
-  "seq": 176,
+  "issued": "2026-11-29T23:50:58Z",
+  "seq": 177,
   "latest": {
-    "launcher": "4.48",
+    "launcher": "4.49",
     "client": "4.48"
   },
-  "notes": "Android: OpenGL ES fallback after a black-screen Vulkan start",
+  "notes": "Android: the log in Android/data/se.rathje.eqc/files/logs",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.48/EQC-4.48.apk",
-      "sha256": "3ad9e497a555895d4e1be1a2989bebcbccc485c0208a3c1d03a3d8d734080c6d",
-      "size": 38342201
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.49/EQC-4.49.apk",
+      "sha256": "862c8845c3b7e12aa5329e19a256a8b20c4a5e4c4e02a2a97c6b96d7ebd427d7",
+      "size": 38342585
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.48/EQC-Launcher-Setup-4.48.exe",
-      "sha256": "8d97c606a6d99f558efbc2504a193677a3766efccc4166af9cffa34962bb14d3",
-      "size": 44442964
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.49/EQC-Launcher-Setup-4.49.exe",
+      "sha256": "5e851dddff876bb8aa93781dc34323f938b56c9ba9cd2cf8faf3095dd62d8f28",
+      "size": 44444812
     }
   },
   "minVersions": {
