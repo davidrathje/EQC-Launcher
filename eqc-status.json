@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-30T18:56:27Z",
-  "seq": 187,
+  "issued": "2026-11-30T21:10:24Z",
+  "seq": 188,
   "latest": {
-    "launcher": "4.54",
+    "launcher": "4.55",
     "client": "4.54"
   },
-  "notes": "Dragged items stay in their slot on Touch; DDS textures (Luclin+, HQ packs) no longer upside down.",
+  "notes": "Android: the renderer checks its own first picture and switches to OpenGL ES by itself",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.54/EQC-4.54.apk",
-      "sha256": "2fb9b114044b9b195183a5816e372fb4489b36ee79bc994d325bea13464a2758",
-      "size": 45644057
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.55/EQC-4.55.apk",
+      "sha256": "d0bf20745df73a6ebd5b62ae381e68f18f5b5c5e856c66d8e2c95d5531020093",
+      "size": 45645197
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.54/EQC-Launcher-Setup-4.54.exe",
-      "sha256": "2c94f7f69ddfbd90c2bc34b84037e90d9edc0be7f241d021b244ec2bc64b1eab",
-      "size": 51698232
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.55/EQC-Launcher-Setup-4.55.exe",
+      "sha256": "d53d3d98ec781b6d3f4eacf56ace5c8f7965a48edda436d44a1dd470d6368b39",
+      "size": 51702057
     }
   },
   "minVersions": {
