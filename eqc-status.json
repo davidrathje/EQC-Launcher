@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-29T23:51:17Z",
-  "seq": 178,
+  "issued": "2026-11-30T08:42:53Z",
+  "seq": 179,
   "latest": {
-    "launcher": "4.49",
+    "launcher": "4.50",
     "client": "4.49"
   },
-  "notes": "Android: the log in Android/data/se.rathje.eqc/files/logs",
+  "notes": "Touch merchant drag scrolling; phone texture loading as before 4.47",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.49/EQC-4.49.apk",
-      "sha256": "862c8845c3b7e12aa5329e19a256a8b20c4a5e4c4e02a2a97c6b96d7ebd427d7",
-      "size": 38342585
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.50/EQC-4.50.apk",
+      "sha256": "c8998a882ba1b2ed214ebf94c45f0f90a446fa7356748f383de2069a78782192",
+      "size": 38343977
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.49/EQC-Launcher-Setup-4.49.exe",
-      "sha256": "5e851dddff876bb8aa93781dc34323f938b56c9ba9cd2cf8faf3095dd62d8f28",
-      "size": 44444812
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.50/EQC-Launcher-Setup-4.50.exe",
+      "sha256": "6fd026398618baa218995415a965b4e4b5bb1662524956715acb875f2e4a1a29",
+      "size": 44443437
     }
   },
   "minVersions": {
