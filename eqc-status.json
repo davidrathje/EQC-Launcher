@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-11-30T23:55:41Z",
-  "seq": 193,
+  "issued": "2026-12-01T09:21:54Z",
+  "seq": 194,
   "latest": {
-    "launcher": "4.57",
+    "launcher": "4.58",
     "client": "4.57"
   },
-  "notes": "Launcher: a folder without the Project 1999 files is no longer shown as valid",
+  "notes": "Launcher packs the game files again after the Project 1999 files are installed",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.57/EQC-4.57.apk",
-      "sha256": "be62d54be61898e9ae87098c6a761a4417861a6cfde5cbd74a75f319629b08e3",
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.58/EQC-4.58.apk",
+      "sha256": "266e913f52b2cd1996962502d66e2c20d84a071364092bcd21261cf88cb638a0",
       "size": 45646665
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.57/EQC-Launcher-Setup-4.57.exe",
-      "sha256": "8f42886a9c41627fd9a036bdd6428d1e0e836a04ac817188df0fdbfd6de75a76",
-      "size": 51697239
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.58/EQC-Launcher-Setup-4.58.exe",
+      "sha256": "7f8750a29306c88e4911a1f4c93de8a80f05a35ec77dcf70230a5cc6cfd65752",
+      "size": 51697977
     }
   },
   "minVersions": {
