@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-02T14:16:11Z",
-  "seq": 196,
+  "issued": "2026-12-02T14:16:37Z",
+  "seq": 197,
   "latest": {
     "launcher": "4.59",
-    "client": "4.58"
+    "client": "4.59"
   },
   "notes": "Original GDI text, title colours, list alignment; Touch reply/history, resize grips, group window, keys page; browser downloads; compass removed (not on P99)",
   "assets": {
