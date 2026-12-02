@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-02T18:09:58Z",
-  "seq": 201,
+  "issued": "2026-12-02T21:28:56Z",
+  "seq": 202,
   "latest": {
-    "launcher": "4.61",
+    "launcher": "4.62",
     "client": "4.61"
   },
-  "notes": "Original list look, EQLSUI login screens, skin-drawn Character Select/Spellbook/editor, text spacing fix, Touch skin pieces, reply chip next to history arrows",
+  "notes": "Square walk stick, Group button in the selector, Touch default places without overlaps",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.61/EQC-4.61.apk",
-      "sha256": "74d2883b8575509c0e276beac29246f067d080ef01de12e4e260a20a67ce7a32",
-      "size": 45953065
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.62/EQC-4.62.apk",
+      "sha256": "6a203b9954d35220340bf529a1c5424b69810611f2fab1c7499370bc89d260d7",
+      "size": 45955769
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.61/EQC-Launcher-Setup-4.61.exe",
-      "sha256": "e5d912704c07dc2eb1282eaa34ceaf6e322a4737e9cff553c5b4e3754f36dac7",
-      "size": 51775089
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.62/EQC-Launcher-Setup-4.62.exe",
+      "sha256": "461b86762107561bed02cb68f7a7ebe3422fc5f8065a1318d0f514aed17d0533",
+      "size": 51778752
     }
   },
   "minVersions": {
