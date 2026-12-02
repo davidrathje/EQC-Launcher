@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-01T09:22:17Z",
-  "seq": 195,
+  "issued": "2026-12-02T14:16:11Z",
+  "seq": 196,
   "latest": {
-    "launcher": "4.58",
+    "launcher": "4.59",
     "client": "4.58"
   },
-  "notes": "Launcher packs the game files again after the Project 1999 files are installed",
+  "notes": "Original GDI text, title colours, list alignment; Touch reply/history, resize grips, group window, keys page; browser downloads; compass removed (not on P99)",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.58/EQC-4.58.apk",
-      "sha256": "266e913f52b2cd1996962502d66e2c20d84a071364092bcd21261cf88cb638a0",
-      "size": 45646665
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.59/EQC-4.59.apk",
+      "sha256": "aaafc33aa04c05d4fadb73d305c841f77027c615821cff118966eb4f9a6f85b1",
+      "size": 45879513
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.58/EQC-Launcher-Setup-4.58.exe",
-      "sha256": "7f8750a29306c88e4911a1f4c93de8a80f05a35ec77dcf70230a5cc6cfd65752",
-      "size": 51697977
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.59/EQC-Launcher-Setup-4.59.exe",
+      "sha256": "0987ace2e3ed5f9693313104bff019006faba098907a4ed14da6e88be6478187",
+      "size": 51760916
     }
   },
   "minVersions": {
