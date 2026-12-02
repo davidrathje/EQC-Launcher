@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-02T18:09:35Z",
-  "seq": 200,
+  "issued": "2026-12-02T18:09:58Z",
+  "seq": 201,
   "latest": {
     "launcher": "4.61",
-    "client": "4.60"
+    "client": "4.61"
   },
   "notes": "Original list look, EQLSUI login screens, skin-drawn Character Select/Spellbook/editor, text spacing fix, Touch skin pieces, reply chip next to history arrows",
   "assets": {
