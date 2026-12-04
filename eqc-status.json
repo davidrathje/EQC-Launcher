@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-04T20:11:36Z",
-  "seq": 208,
+  "issued": "2026-12-04T20:12:10Z",
+  "seq": 209,
   "latest": {
     "launcher": "4.65",
-    "client": "4.64"
+    "client": "4.65"
   },
   "notes": "Masked textures as the original, light clock, character select stone detail",
   "assets": {
