@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-04T20:12:10Z",
-  "seq": 209,
+  "issued": "2026-12-04T20:44:40Z",
+  "seq": 210,
   "latest": {
-    "launcher": "4.65",
+    "launcher": "4.66",
     "client": "4.65"
   },
-  "notes": "Masked textures as the original, light clock, character select stone detail",
+  "notes": "Options Filters combo list fixed",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.65/EQC-4.65.apk",
-      "sha256": "64534f044f4cdc7b426574f1953e6d56e3da0d6756c9956282c2ec9f3d2c92ea",
-      "size": 45887787
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.66/EQC-4.66.apk",
+      "sha256": "c99afb4f33fc281e0f86634ce227768203f6cabbe544b61ef8bf5b6e953fbc76",
+      "size": 45887979
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.65/EQC-Launcher-Setup-4.65.exe",
-      "sha256": "dc8298f86c7abbb78bbe30c76bdca987ce36b0afd96f59fa2c81db3850130f19",
-      "size": 51771869
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.66/EQC-Launcher-Setup-4.66.exe",
+      "sha256": "199c29759f11ad4fe4ac70861ec784c2e8691a7a1ec61c791777e40837662112",
+      "size": 51768608
     }
   },
   "minVersions": {
