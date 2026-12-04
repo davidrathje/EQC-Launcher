@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-04T00:49:33Z",
-  "seq": 204,
+  "issued": "2026-12-04T00:49:58Z",
+  "seq": 205,
   "latest": {
     "launcher": "4.63",
-    "client": "4.62"
+    "client": "4.63"
   },
   "notes": "Spawn and corpse clicks, right click keeps the target, Eye of Zomm control, spell sounds and animations, separate map and minimap opacity.",
   "assets": {
