@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-04T00:49:58Z",
-  "seq": 205,
+  "issued": "2026-12-04T02:13:56Z",
+  "seq": 206,
   "latest": {
-    "launcher": "4.63",
+    "launcher": "4.64",
     "client": "4.63"
   },
-  "notes": "Spawn and corpse clicks, right click keeps the target, Eye of Zomm control, spell sounds and animations, separate map and minimap opacity.",
+  "notes": "Pet-only spells on charmed pets, pet window click targets the pet, EQC theme plays through the login flow.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.63/EQC-4.63.apk",
-      "sha256": "783c5d7fddabaec65b800c3eda34c97c0c0ab4d0428fbf360a3040384a8f7254",
-      "size": 45862075
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.64/EQC-4.64.apk",
+      "sha256": "f311c9e1b7584d3c433d8987e1f563848961651d90862448d8001b5fc2643817",
+      "size": 45862651
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.63/EQC-Launcher-Setup-4.63.exe",
-      "sha256": "fd5bf5d6c7d8479c426903109780ed25465cad57c6679a02830af647e31659f8",
-      "size": 51768328
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.64/EQC-Launcher-Setup-4.64.exe",
+      "sha256": "03610cbe218b5e25f52b79f62d15a2dd91fb629b3f844e742cb6a67b722db2f6",
+      "size": 51767008
     }
   },
   "minVersions": {
