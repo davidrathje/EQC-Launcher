@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-05T09:42:37Z",
-  "seq": 214,
+  "issued": "2026-12-05T09:42:57Z",
+  "seq": 215,
   "latest": {
     "launcher": "4.68",
-    "client": "4.67"
+    "client": "4.68"
   },
   "notes": "Player, Target and buff windows follow the window alpha",
   "assets": {
