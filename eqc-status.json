@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-04T20:45:03Z",
-  "seq": 211,
+  "issued": "2026-12-05T09:06:40Z",
+  "seq": 212,
   "latest": {
-    "launcher": "4.66",
+    "launcher": "4.67",
     "client": "4.66"
   },
-  "notes": "Options Filters combo list fixed",
+  "notes": "Options combo picks below the window; walk/run sent to the server",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.66/EQC-4.66.apk",
-      "sha256": "c99afb4f33fc281e0f86634ce227768203f6cabbe544b61ef8bf5b6e953fbc76",
-      "size": 45887979
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.67/EQC-4.67.apk",
+      "sha256": "e6d654fb9a2143bd5f09a9864ba7185495f9b080616492aa2778add60b398e0b",
+      "size": 45889547
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.66/EQC-Launcher-Setup-4.66.exe",
-      "sha256": "199c29759f11ad4fe4ac70861ec784c2e8691a7a1ec61c791777e40837662112",
-      "size": 51768608
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.67/EQC-Launcher-Setup-4.67.exe",
+      "sha256": "9a035e0d1cabc582ee53430a702a04c86a35a83c2132d028732e4964cb163f9a",
+      "size": 51771682
     }
   },
   "minVersions": {
