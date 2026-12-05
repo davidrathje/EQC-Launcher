@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-05T19:09:07Z",
-  "seq": 217,
+  "issued": "2026-12-05T21:47:49Z",
+  "seq": 218,
   "latest": {
-    "launcher": "4.69",
+    "launcher": "4.70",
     "client": "4.69"
   },
-  "notes": "Touch per-window Scale, faster packing, casting bar on top, bag open with item on cursor, door crates/boards, map Nearby removed",
+  "notes": "Giants/dragons clickable again, book spell drops from the cursor, spell cursor icon as original",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.69/EQC-4.69.apk",
-      "sha256": "88e4f96c20d1ceda501700cded1080409ca239e6ea811ea7d2bd86d5ad8828c0",
-      "size": 45919499
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.70/EQC-4.70.apk",
+      "sha256": "16172d264307bce3d83b141b02eb528b5ee2bec0bbdb1af0653f099ae8598310",
+      "size": 45919915
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.69/EQC-Launcher-Setup-4.69.exe",
-      "sha256": "e445e2e31f83271ccbe61c1e43e6452e99ae5b0f1ad2f0289ef5a7bf8f7fccb1",
-      "size": 51786645
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.70/EQC-Launcher-Setup-4.70.exe",
+      "sha256": "bb00adba8464d6d5d2f8307220b63bfd562b2b084e3b89bc45b7a7f5016443c7",
+      "size": 51785474
     }
   },
   "minVersions": {
