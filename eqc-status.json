@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-06T22:39:09Z",
-  "seq": 230,
+  "issued": "2026-12-06T22:39:33Z",
+  "seq": 231,
   "latest": {
     "launcher": "4.76",
-    "client": "4.75"
+    "client": "4.76"
   },
   "notes": "Wood Elf / Halfling Hide; skill list shows only usable skills; Touch pick-up follows a moved Inventory; Default_UMG listed on Dev.",
   "assets": {
