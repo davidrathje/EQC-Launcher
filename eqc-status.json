@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-06T17:57:20Z",
-  "seq": 227,
+  "issued": "2026-12-06T19:10:54Z",
+  "seq": 228,
   "latest": {
-    "launcher": "4.74",
+    "launcher": "4.75",
     "client": "4.74"
   },
-  "notes": "Touch: eight-way stick at the original's speeds (diagonal forward + strafe is faster); Menu > Net Status = F11.",
+  "notes": "Touch: auto-run keeps full speed while steering; equipped items pop up above their own slot.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.74/EQC-4.74.apk",
-      "sha256": "04327303756148312ecc0cca3d05ebec9fe8e386f9ca84e91e13baa15e006818",
-      "size": 45927739
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.75/EQC-4.75.apk",
+      "sha256": "04469b11638016cf96f2f2238b0a14ad82d24c2595b141d8c6e14bde62bce5d4",
+      "size": 45928191
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.74/EQC-Launcher-Setup-4.74.exe",
-      "sha256": "2899e6118f651544bc33deaf375c2791d5838398523a77c436aa3f21c6ea1810",
-      "size": 51789467
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.75/EQC-Launcher-Setup-4.75.exe",
+      "sha256": "eabaeaa4b227b5434285743c318ee55f8ee4d1ab1d1181fe9a8f2539ac2cbca5",
+      "size": 51791619
     }
   },
   "minVersions": {
