@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-06T02:38:44Z",
-  "seq": 221,
+  "issued": "2026-12-06T10:51:07Z",
+  "seq": 222,
   "latest": {
-    "launcher": "4.71",
+    "launcher": "4.72",
     "client": "4.71"
   },
-  "notes": "Nights no longer pitch black (standard lighting); Touch: collapsed corpses can be looted",
+  "notes": "Windows: corpses, NPCs, players and dragons click as easily as in the original; hotbuttons per character and server; Illusion: Skeleton sits and stands the right way",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.71/EQC-4.71.apk",
-      "sha256": "f77d4b26ffdb6bc8c745ff119d9b334134f1a391872ec732b5eca28e69a9093d",
-      "size": 45918795
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.72/EQC-4.72.apk",
+      "sha256": "3aa54474e0dd41d0e88091f326b5cc35259098396112eb1bd0c1c60910330ebf",
+      "size": 45931003
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.71/EQC-Launcher-Setup-4.71.exe",
-      "sha256": "1b4ef192c55251bb01d3ca8e69f32c066f0cd83e455e3a4693847b05e69b217f",
-      "size": 51787523
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.72/EQC-Launcher-Setup-4.72.exe",
+      "sha256": "d8a18672c831798729c432dce6db65b1ef01a5ddc519f94c7be5ea3f706c53e5",
+      "size": 51795416
     }
   },
   "minVersions": {
