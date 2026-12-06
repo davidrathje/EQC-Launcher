@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-06T19:11:14Z",
-  "seq": 229,
+  "issued": "2026-12-06T22:39:09Z",
+  "seq": 230,
   "latest": {
-    "launcher": "4.75",
+    "launcher": "4.76",
     "client": "4.75"
   },
-  "notes": "Touch: auto-run keeps full speed while steering; equipped items pop up above their own slot.",
+  "notes": "Wood Elf / Halfling Hide; skill list shows only usable skills; Touch pick-up follows a moved Inventory; Default_UMG listed on Dev.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.75/EQC-4.75.apk",
-      "sha256": "04469b11638016cf96f2f2238b0a14ad82d24c2595b141d8c6e14bde62bce5d4",
-      "size": 45928191
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.76/EQC-4.76.apk",
+      "sha256": "2c4659a607601f5014cc8c1777a243617274e6abb1ecb8c0e42a8557c9253b36",
+      "size": 45929515
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.75/EQC-Launcher-Setup-4.75.exe",
-      "sha256": "eabaeaa4b227b5434285743c318ee55f8ee4d1ab1d1181fe9a8f2539ac2cbca5",
-      "size": 51791619
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.76/EQC-Launcher-Setup-4.76.exe",
+      "sha256": "a439f586b16df61c0d6acf69e4aacfde9d348577a5cb3f1fdfb9a8313f601ad9",
+      "size": 51795685
     }
   },
   "minVersions": {
