@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-06T16:31:06Z",
-  "seq": 225,
+  "issued": "2026-12-06T17:56:59Z",
+  "seq": 226,
   "latest": {
-    "launcher": "4.73",
+    "launcher": "4.74",
     "client": "4.73"
   },
-  "notes": "Touch: corpses (spiders, beetles), NPCs and players are targeted like the original.",
+  "notes": "Touch: eight-way stick at the original's speeds (diagonal forward + strafe is faster); Menu > Net Status = F11.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.73/EQC-4.73.apk",
-      "sha256": "19a969490532127f7382f4f53a2f8bd74d0ae3628bda44f83d713da5e64578a0",
-      "size": 45927611
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.74/EQC-4.74.apk",
+      "sha256": "04327303756148312ecc0cca3d05ebec9fe8e386f9ca84e91e13baa15e006818",
+      "size": 45927739
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.73/EQC-Launcher-Setup-4.73.exe",
-      "sha256": "2e1c1804d0a3aa3454b14ca54ebe32aa5b9b2a14ff778848ec618a8287a8596d",
-      "size": 51793377
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.74/EQC-Launcher-Setup-4.74.exe",
+      "sha256": "2899e6118f651544bc33deaf375c2791d5838398523a77c436aa3f21c6ea1810",
+      "size": 51789467
     }
   },
   "minVersions": {
