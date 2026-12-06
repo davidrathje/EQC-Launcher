@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-05T21:48:08Z",
-  "seq": 219,
+  "issued": "2026-12-06T02:38:19Z",
+  "seq": 220,
   "latest": {
-    "launcher": "4.70",
+    "launcher": "4.71",
     "client": "4.70"
   },
-  "notes": "Giants/dragons clickable again, book spell drops from the cursor, spell cursor icon as original",
+  "notes": "Nights no longer pitch black (standard lighting); Touch: collapsed corpses can be looted",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.70/EQC-4.70.apk",
-      "sha256": "16172d264307bce3d83b141b02eb528b5ee2bec0bbdb1af0653f099ae8598310",
-      "size": 45919915
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.71/EQC-4.71.apk",
+      "sha256": "f77d4b26ffdb6bc8c745ff119d9b334134f1a391872ec732b5eca28e69a9093d",
+      "size": 45918795
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.70/EQC-Launcher-Setup-4.70.exe",
-      "sha256": "bb00adba8464d6d5d2f8307220b63bfd562b2b084e3b89bc45b7a7f5016443c7",
-      "size": 51785474
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.71/EQC-Launcher-Setup-4.71.exe",
+      "sha256": "1b4ef192c55251bb01d3ca8e69f32c066f0cd83e455e3a4693847b05e69b217f",
+      "size": 51787523
     }
   },
   "minVersions": {
