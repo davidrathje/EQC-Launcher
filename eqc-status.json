@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-06T02:38:19Z",
-  "seq": 220,
+  "issued": "2026-12-06T02:38:44Z",
+  "seq": 221,
   "latest": {
     "launcher": "4.71",
-    "client": "4.70"
+    "client": "4.71"
   },
   "notes": "Nights no longer pitch black (standard lighting); Touch: collapsed corpses can be looted",
   "assets": {
