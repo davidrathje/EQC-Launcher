@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-07T01:43:10Z",
-  "seq": 234,
+  "issued": "2026-12-07T01:43:30Z",
+  "seq": 235,
   "latest": {
     "launcher": "4.78",
-    "client": "4.77"
+    "client": "4.78"
   },
   "notes": "Bard song greys the gems while it plays; Default_UMG installed with the desktop client (Developer).",
   "assets": {
