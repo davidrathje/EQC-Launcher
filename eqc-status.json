@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-07T16:58:18Z",
-  "seq": 240,
+  "issued": "2026-12-07T16:58:43Z",
+  "seq": 241,
   "latest": {
     "launcher": "4.81",
-    "client": "4.80"
+    "client": "4.81"
   },
   "notes": "HD ambient occlusion: no ring around characters in front of walls (Developer).",
   "assets": {
