@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-07T00:06:29Z",
-  "seq": 233,
+  "issued": "2026-12-07T01:43:10Z",
+  "seq": 234,
   "latest": {
-    "launcher": "4.77",
+    "launcher": "4.78",
     "client": "4.77"
   },
-  "notes": "Bard songs get the instrument bonus (Selo's speed); skeleton stays seated; PvP attack rules closer to the original.",
+  "notes": "Bard song greys the gems while it plays; Default_UMG installed with the desktop client (Developer).",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.77/EQC-4.77.apk",
-      "sha256": "5d0bf0202961a6172c3903f1d1cb45c93d08952f5f6174e4652ecf0922227fa0",
-      "size": 45948299
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.78/EQC-4.78.apk",
+      "sha256": "4e384b02e9fd65f4ed1688a0449f86647bd020f2139ad4b039b90b85272983df",
+      "size": 45949259
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.77/EQC-Launcher-Setup-4.77.exe",
-      "sha256": "7fa04e36450f949ee60b78b46c33944cccfccbecd602ea0383fc5aeda4d3cc84",
-      "size": 51797952
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.78/EQC-Launcher-Setup-4.78.exe",
+      "sha256": "49bf8e86bb1c2b7dc66b4256385ee9373b9d794d190be7bfaf2f9cb9310da291",
+      "size": 51949608
     }
   },
   "minVersions": {
