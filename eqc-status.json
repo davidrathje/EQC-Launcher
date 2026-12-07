@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-07T13:32:12Z",
-  "seq": 238,
+  "issued": "2026-12-07T13:32:39Z",
+  "seq": 239,
   "latest": {
     "launcher": "4.80",
-    "client": "4.79"
+    "client": "4.80"
   },
   "notes": "HD graphics options (Developer), Default_UMG colours, skill-cap table from a non-identical eqgame.exe",
   "assets": {
