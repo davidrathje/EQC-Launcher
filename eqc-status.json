@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-07T03:11:35Z",
-  "seq": 236,
+  "issued": "2026-12-07T03:11:55Z",
+  "seq": 237,
   "latest": {
     "launcher": "4.79",
-    "client": "4.78"
+    "client": "4.79"
   },
   "notes": "Default_UMG skin polish (Developer); Actions minimize works in every skin.",
   "assets": {
