@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-06T22:39:33Z",
-  "seq": 231,
+  "issued": "2026-12-07T00:06:09Z",
+  "seq": 232,
   "latest": {
-    "launcher": "4.76",
+    "launcher": "4.77",
     "client": "4.76"
   },
-  "notes": "Wood Elf / Halfling Hide; skill list shows only usable skills; Touch pick-up follows a moved Inventory; Default_UMG listed on Dev.",
+  "notes": "Bard songs get the instrument bonus (Selo's speed); skeleton stays seated; PvP attack rules closer to the original.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.76/EQC-4.76.apk",
-      "sha256": "2c4659a607601f5014cc8c1777a243617274e6abb1ecb8c0e42a8557c9253b36",
-      "size": 45929515
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.77/EQC-4.77.apk",
+      "sha256": "5d0bf0202961a6172c3903f1d1cb45c93d08952f5f6174e4652ecf0922227fa0",
+      "size": 45948299
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.76/EQC-Launcher-Setup-4.76.exe",
-      "sha256": "a439f586b16df61c0d6acf69e4aacfde9d348577a5cb3f1fdfb9a8313f601ad9",
-      "size": 51795685
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.77/EQC-Launcher-Setup-4.77.exe",
+      "sha256": "7fa04e36450f949ee60b78b46c33944cccfccbecd602ea0383fc5aeda4d3cc84",
+      "size": 51797952
     }
   },
   "minVersions": {
