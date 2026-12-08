@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-07T16:58:43Z",
-  "seq": 241,
+  "issued": "2026-12-08T15:33:58Z",
+  "seq": 242,
   "latest": {
-    "launcher": "4.81",
+    "launcher": "4.82",
     "client": "4.81"
   },
-  "notes": "HD ambient occlusion: no ring around characters in front of walls (Developer).",
+  "notes": "Touch number keyboard for exact amounts; rain/snow colours; NPC names; player picking; creature variants",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.81/EQC-4.81.apk",
-      "sha256": "70af55f03febd6f1dd61c584713a921cba8d37baad8b5cfcd13bf6e155e58226",
-      "size": 45985915
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.82/EQC-4.82.apk",
+      "sha256": "a792112a070e95a888049e1f933bc5e85e10af6db91df2bbc8333d0cdc379d32",
+      "size": 45982379
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.81/EQC-Launcher-Setup-4.81.exe",
-      "sha256": "a147951b243d5e9fe47c41fa9f95a4791eceed489a1b4d0595e621c6f944ad21",
-      "size": 51941566
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.82/EQC-Launcher-Setup-4.82.exe",
+      "sha256": "6194b3a2008f3d97de698ee8c23ccc1c0ca54e621c1063d851f870a9098d99c1",
+      "size": 51947805
     }
   },
   "minVersions": {
