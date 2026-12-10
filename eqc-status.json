@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-08T20:47:52Z",
-  "seq": 245,
+  "issued": "2026-12-10T01:34:42Z",
+  "seq": 246,
   "latest": {
-    "launcher": "4.83",
+    "launcher": "4.84",
     "client": "4.83"
   },
-  "notes": "Touch: round picked-up coins; plates clear tall helms",
+  "notes": "Trade item stats fixed; original button captions; chat wrap without indent; char select skin",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.83/EQC-4.83.apk",
-      "sha256": "f5d252eebadf07749760bc20dd11b7b4b31957bc0ee78f95d4b8df7b86dc63f9",
-      "size": 45982955
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.84/EQC-4.84.apk",
+      "sha256": "02d7e854e769e0bb68164644510fb5957358be37c17325ddf708c7c53a46f7aa",
+      "size": 45983819
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.83/EQC-Launcher-Setup-4.83.exe",
-      "sha256": "5420763bd3f349eaf3ed6d0c8a4c15c33e16a8d9ec6f6f564f0ef9a3d0c816bb",
-      "size": 51945308
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.84/EQC-Launcher-Setup-4.84.exe",
+      "sha256": "fb478dd63ec8121001ce0aacb79aad84a058ef115052ebef6a1b7d0a98ba2111",
+      "size": 51944188
     }
   },
   "minVersions": {
