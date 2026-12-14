@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-14T18:28:40Z",
-  "seq": 251,
+  "issued": "2026-12-14T20:55:13Z",
+  "seq": 252,
   "latest": {
-    "launcher": "4.86",
+    "launcher": "4.87",
     "client": "4.86"
   },
-  "notes": "Plane of Sky: falling off the island zones you to East Freeport instead of disconnecting.",
+  "notes": "Follow and Attack key choice (Dev), Kael brazier crates gone, Illusion glide fixed, inventory fixes.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.86/EQC-4.86.apk",
-      "sha256": "97565886b6729cc953aa48e7a31841b956ec8d2fd9e6ed3996ef4c7b44d0e69f",
-      "size": 46046187
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.87/EQC-4.87.apk",
+      "sha256": "1b714e0a346db29bc3e037af9dd6e89c40df5c080f61dc35dfe463927db1c715",
+      "size": 46048331
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.86/EQC-Launcher-Setup-4.86.exe",
-      "sha256": "cf217220c1d601d2fe53a64e7cdf952f9f72ef95477b504a65bfe1bde3e4b327",
-      "size": 51953155
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.87/EQC-Launcher-Setup-4.87.exe",
+      "sha256": "ef9117166309b3764534507f672b16a8b3bbd1d28df386eba4e894b7b2ccdf7f",
+      "size": 51958108
     }
   },
   "minVersions": {
