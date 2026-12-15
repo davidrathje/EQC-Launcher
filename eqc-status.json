@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-15T21:52:29Z",
-  "seq": 258,
+  "issued": "2026-12-15T21:52:50Z",
+  "seq": 259,
   "latest": {
     "launcher": "4.90",
-    "client": "4.89"
+    "client": "4.90"
   },
   "notes": "Maps show invisible spawns; Default_UMG Effects/Songs columns and wider Casting window; --login start option",
   "assets": {
