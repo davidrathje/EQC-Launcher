@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-15T00:44:09Z",
-  "seq": 255,
+  "issued": "2026-12-15T01:25:05Z",
+  "seq": 256,
   "latest": {
-    "launcher": "4.88",
+    "launcher": "4.89",
     "client": "4.88"
   },
-  "notes": "Follow and Attack fixes, window positions kept after updates, all of EQC in one folder, Default_UMG inventory pairs",
+  "notes": "Follow and Attack walks around the walls the zone map draws",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.88/EQC-4.88.apk",
-      "sha256": "0b5bc639d9f3d9b25998ef57c88612e5a941d2c51ef792cd82761373998daa2d",
-      "size": 46079771
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.89/EQC-4.89.apk",
+      "sha256": "30dfef913a7863daa04fe2d5ff50cf2b286b6b7efb9344d32112e30585483dc5",
+      "size": 46105467
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.88/EQC-Launcher-Setup-4.88.exe",
-      "sha256": "dc0dcdaea6742b03703f466be4727803ef3b4b50f3b630e23ea3c0f8338a5d7e",
-      "size": 51963390
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.89/EQC-Launcher-Setup-4.89.exe",
+      "sha256": "502af774b80197344fcdc97af86dda3358591937266e561f65cdcea25c63c2bd",
+      "size": 51969455
     }
   },
   "minVersions": {
