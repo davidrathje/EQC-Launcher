@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-14T20:55:37Z",
-  "seq": 253,
+  "issued": "2026-12-15T00:43:44Z",
+  "seq": 254,
   "latest": {
-    "launcher": "4.87",
+    "launcher": "4.88",
     "client": "4.87"
   },
-  "notes": "Follow and Attack key choice (Dev), Kael brazier crates gone, Illusion glide fixed, inventory fixes.",
+  "notes": "Follow and Attack fixes, window positions kept after updates, all of EQC in one folder, Default_UMG inventory pairs",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.87/EQC-4.87.apk",
-      "sha256": "1b714e0a346db29bc3e037af9dd6e89c40df5c080f61dc35dfe463927db1c715",
-      "size": 46048331
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.88/EQC-4.88.apk",
+      "sha256": "0b5bc639d9f3d9b25998ef57c88612e5a941d2c51ef792cd82761373998daa2d",
+      "size": 46079771
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.87/EQC-Launcher-Setup-4.87.exe",
-      "sha256": "ef9117166309b3764534507f672b16a8b3bbd1d28df386eba4e894b7b2ccdf7f",
-      "size": 51958108
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.88/EQC-Launcher-Setup-4.88.exe",
+      "sha256": "dc0dcdaea6742b03703f466be4727803ef3b4b50f3b630e23ea3c0f8338a5d7e",
+      "size": 51963390
     }
   },
   "minVersions": {
