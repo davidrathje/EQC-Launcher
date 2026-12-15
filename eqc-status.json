@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-15T01:25:26Z",
-  "seq": 257,
+  "issued": "2026-12-15T21:52:29Z",
+  "seq": 258,
   "latest": {
-    "launcher": "4.89",
+    "launcher": "4.90",
     "client": "4.89"
   },
-  "notes": "Follow and Attack walks around the walls the zone map draws",
+  "notes": "Maps show invisible spawns; Default_UMG Effects/Songs columns and wider Casting window; --login start option",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.89/EQC-4.89.apk",
-      "sha256": "30dfef913a7863daa04fe2d5ff50cf2b286b6b7efb9344d32112e30585483dc5",
-      "size": 46105467
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.90/EQC-4.90.apk",
+      "sha256": "513071d7a84a9113e1650e23de2c3ad4db1c9e803ef5335e450a706302ac6b0b",
+      "size": 46110283
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.89/EQC-Launcher-Setup-4.89.exe",
-      "sha256": "502af774b80197344fcdc97af86dda3358591937266e561f65cdcea25c63c2bd",
-      "size": 51969455
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.90/EQC-Launcher-Setup-4.90.exe",
+      "sha256": "b72435d1c53e1459da55526bcf0ee18a9a20f66207d3e987d05abf3f36219b93",
+      "size": 51975133
     }
   },
   "minVersions": {
