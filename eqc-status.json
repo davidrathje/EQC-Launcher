@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T16:00:57Z",
-  "seq": 269,
+  "issued": "2026-12-16T18:06:08Z",
+  "seq": 270,
   "latest": {
-    "launcher": "4.95",
+    "launcher": "4.96",
     "client": "4.95"
   },
-  "notes": "Maintenance update.",
+  "notes": "Bug fixes: spell missiles, shared bank money, Default_UMG windows.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.95/EQC-4.95.apk",
-      "sha256": "664c24fa0a41cc07eb81189ad2c456ee0f0293c394f65639835f7481f997c90a",
-      "size": 46137355
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.96/EQC-4.96.apk",
+      "sha256": "7f975ed68412e18ce18c27f89cb189b6c6ae309be38c245d54c442ef8d052033",
+      "size": 46143355
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.95/EQC-Launcher-Setup-4.95.exe",
-      "sha256": "6a942aad3699ad6bee9be4e1bbaa37562c80f1d97d9ef7b4f7cf17e9d3be4818",
-      "size": 52641420
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.96/EQC-Launcher-Setup-4.96.exe",
+      "sha256": "41be3a84237677af7ed7b609cf9ce045eb5b309fb214f3e4308e4abb3612f47b",
+      "size": 52649651
     }
   },
   "minVersions": {
