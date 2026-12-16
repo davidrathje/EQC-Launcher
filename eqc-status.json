@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T02:52:54Z",
-  "seq": 261,
+  "issued": "2026-12-16T10:23:18Z",
+  "seq": 262,
   "latest": {
-    "launcher": "4.91",
+    "launcher": "4.92",
     "client": "4.91"
   },
-  "notes": "/follow no longer shuffles while standing; the font list scrolls and every font takes effect; empty Effects/Songs squares move the window",
+  "notes": "Hidden doors no longer drawn, tab captions placed as the original, tracking and right-aligned text fixes",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.91/EQC-4.91.apk",
-      "sha256": "41c0e55515e185e509b6a2b1fec41e562f2766ad2db6be2d0c3bc27ead67b78b",
-      "size": 46135531
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.92/EQC-4.92.apk",
+      "sha256": "9f1a17ed37086c46dffa5ebd68de924091c8302c2372e0d75166a693fcb04cac",
+      "size": 46137355
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.91/EQC-Launcher-Setup-4.91.exe",
-      "sha256": "4d0f2fba6b60b965257ae34c2ac494c9b3afce9a9f86d8fbae1fe81728b751cd",
-      "size": 51978303
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.92/EQC-Launcher-Setup-4.92.exe",
+      "sha256": "56641bb76c6b1669acdde656a6a78c5cc901c7acab8234264348a2468eb6afb4",
+      "size": 51978871
     }
   },
   "minVersions": {
