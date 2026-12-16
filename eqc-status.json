@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T18:06:08Z",
-  "seq": 270,
+  "issued": "2026-12-16T18:06:37Z",
+  "seq": 271,
   "latest": {
     "launcher": "4.96",
-    "client": "4.95"
+    "client": "4.96"
   },
   "notes": "Bug fixes: spell missiles, shared bank money, Default_UMG windows.",
   "assets": {
