@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T18:06:37Z",
-  "seq": 271,
+  "issued": "2026-12-16T19:08:27Z",
+  "seq": 272,
   "latest": {
-    "launcher": "4.96",
+    "launcher": "4.97",
     "client": "4.96"
   },
-  "notes": "Bug fixes: spell missiles, shared bank money, Default_UMG windows.",
+  "notes": "Race 71 citizens (gender 2) drawn as women, as on P99.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.96/EQC-4.96.apk",
-      "sha256": "7f975ed68412e18ce18c27f89cb189b6c6ae309be38c245d54c442ef8d052033",
-      "size": 46143355
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.97/EQC-4.97.apk",
+      "sha256": "60ab83ae64017d2dda1160d4e4aa2df6000d83d4805caece36d33be8a15a0350",
+      "size": 46143547
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.96/EQC-Launcher-Setup-4.96.exe",
-      "sha256": "41be3a84237677af7ed7b609cf9ce045eb5b309fb214f3e4308e4abb3612f47b",
-      "size": 52649651
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.97/EQC-Launcher-Setup-4.97.exe",
+      "sha256": "cfff93ebc070a41796e0ee0d7afca59ec24289683270edb9b12d4eab5883501c",
+      "size": 52648671
     }
   },
   "minVersions": {
