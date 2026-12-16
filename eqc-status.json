@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T19:08:48Z",
-  "seq": 273,
+  "issued": "2026-12-16T20:24:36Z",
+  "seq": 274,
   "latest": {
-    "launcher": "4.97",
+    "launcher": "4.98",
     "client": "4.97"
   },
-  "notes": "Race 71 citizens (gender 2) drawn as women, as on P99.",
+  "notes": "Maintenance update.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.97/EQC-4.97.apk",
-      "sha256": "60ab83ae64017d2dda1160d4e4aa2df6000d83d4805caece36d33be8a15a0350",
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.98/EQC-4.98.apk",
+      "sha256": "7162d15eea2530612dd9535ce04b8c89ace07ec163d34c0b769a609c4e27073e",
       "size": 46143547
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.97/EQC-Launcher-Setup-4.97.exe",
-      "sha256": "cfff93ebc070a41796e0ee0d7afca59ec24289683270edb9b12d4eab5883501c",
-      "size": 52648671
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.98/EQC-Launcher-Setup-4.98.exe",
+      "sha256": "d26d7f9bf12d7a225e58ca819ef0b67fd3ae96f7b8c2336fe418e258c1032638",
+      "size": 52649313
     }
   },
   "minVersions": {
