@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T19:08:27Z",
-  "seq": 272,
+  "issued": "2026-12-16T19:08:48Z",
+  "seq": 273,
   "latest": {
     "launcher": "4.97",
-    "client": "4.96"
+    "client": "4.97"
   },
   "notes": "Race 71 citizens (gender 2) drawn as women, as on P99.",
   "assets": {
