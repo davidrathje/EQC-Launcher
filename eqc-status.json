@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T15:28:11Z",
-  "seq": 267,
+  "issued": "2026-12-16T16:00:28Z",
+  "seq": 268,
   "latest": {
-    "launcher": "4.94",
+    "launcher": "4.95",
     "client": "4.94"
   },
   "notes": "Maintenance update.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.94/EQC-4.94.apk",
-      "sha256": "d5a9d51261dcb65d10a2764502aa3016c1b78a239057f169176c8872dc1da6ce",
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.95/EQC-4.95.apk",
+      "sha256": "664c24fa0a41cc07eb81189ad2c456ee0f0293c394f65639835f7481f997c90a",
       "size": 46137355
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.94/EQC-Launcher-Setup-4.94.exe",
-      "sha256": "b7c1aa6bc9fd24bc077ff8026865ac98d63866e17737ecc613dbfe3848417db9",
-      "size": 52639426
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.95/EQC-Launcher-Setup-4.95.exe",
+      "sha256": "6a942aad3699ad6bee9be4e1bbaa37562c80f1d97d9ef7b4f7cf17e9d3be4818",
+      "size": 52641420
     }
   },
   "minVersions": {
