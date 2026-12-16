@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T16:00:28Z",
-  "seq": 268,
+  "issued": "2026-12-16T16:00:57Z",
+  "seq": 269,
   "latest": {
     "launcher": "4.95",
-    "client": "4.94"
+    "client": "4.95"
   },
   "notes": "Maintenance update.",
   "assets": {
