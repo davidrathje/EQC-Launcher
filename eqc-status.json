@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T10:23:50Z",
-  "seq": 263,
+  "issued": "2026-12-16T13:24:57Z",
+  "seq": 264,
   "latest": {
-    "launcher": "4.92",
+    "launcher": "4.93",
     "client": "4.92"
   },
-  "notes": "Hidden doors no longer drawn, tab captions placed as the original, tracking and right-aligned text fixes",
+  "notes": "Launcher maintenance update",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.92/EQC-4.92.apk",
-      "sha256": "9f1a17ed37086c46dffa5ebd68de924091c8302c2372e0d75166a693fcb04cac",
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.93/EQC-4.93.apk",
+      "sha256": "8380bf3d6dbd86706d3c2917ad8e52e6c2ac5af7106ed62e802d5b2706a627a7",
       "size": 46137355
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.92/EQC-Launcher-Setup-4.92.exe",
-      "sha256": "56641bb76c6b1669acdde656a6a78c5cc901c7acab8234264348a2468eb6afb4",
-      "size": 51978871
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.93/EQC-Launcher-Setup-4.93.exe",
+      "sha256": "b84586bb213c594b5b9cb780668e1ef8c8262cd84b1919abb5113869cf032762",
+      "size": 51983436
     }
   },
   "minVersions": {
