@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-16T21:50:04Z",
-  "seq": 277,
+  "issued": "2026-12-17T00:14:14Z",
+  "seq": 278,
   "latest": {
-    "launcher": "4.99",
+    "launcher": "5.00",
     "client": "4.99"
   },
-  "notes": "Maintenance update.",
+  "notes": "Camp reaches character select when the zone link stays open.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v4.99/EQC-4.99.apk",
-      "sha256": "aeff97d7214543e074ff7c11689e54055e5f473851160b41d40cd52f2b59e8d9",
-      "size": 46143755
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.00/EQC-5.00.apk",
+      "sha256": "0ecf1b91bc4aa2be7e98dafc6c063d4ae707487030cda0b332976c5b0b5c3fb1",
+      "size": 46143819
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v4.99/EQC-Launcher-Setup-4.99.exe",
-      "sha256": "98588889c15daa0061899c35811f80c443e8ee383d289f608c6e214f74c3f138",
-      "size": 52642757
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.00/EQC-Launcher-Setup-5.00.exe",
+      "sha256": "52e09072efc28cb0dd12972336e0f802f387a9152eca75f14153d63c186ee7ac",
+      "size": 52650562
     }
   },
   "minVersions": {
