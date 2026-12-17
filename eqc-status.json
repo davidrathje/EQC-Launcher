@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-17T00:14:14Z",
-  "seq": 278,
+  "issued": "2026-12-17T00:14:35Z",
+  "seq": 279,
   "latest": {
     "launcher": "5.00",
-    "client": "4.99"
+    "client": "5.00"
   },
   "notes": "Camp reaches character select when the zone link stays open.",
   "assets": {
