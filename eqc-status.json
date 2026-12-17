@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-17T00:14:35Z",
-  "seq": 279,
+  "issued": "2026-12-17T23:18:56Z",
+  "seq": 280,
   "latest": {
-    "launcher": "5.00",
+    "launcher": "5.01",
     "client": "5.00"
   },
-  "notes": "Camp reaches character select when the zone link stays open.",
+  "notes": "The game window keeps its place.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.00/EQC-5.00.apk",
-      "sha256": "0ecf1b91bc4aa2be7e98dafc6c063d4ae707487030cda0b332976c5b0b5c3fb1",
-      "size": 46143819
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.01/EQC-5.01.apk",
+      "sha256": "a46a701eaac6cd07a079615fc4953b67c57be86ec04905f2ff7ffec2096ecaf3",
+      "size": 46143947
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.00/EQC-Launcher-Setup-5.00.exe",
-      "sha256": "52e09072efc28cb0dd12972336e0f802f387a9152eca75f14153d63c186ee7ac",
-      "size": 52650562
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.01/EQC-Launcher-Setup-5.01.exe",
+      "sha256": "0b4c7218df8e4f8bbc23d60d910dd67165970fbc568fecf7bc11e3f8e593c1f3",
+      "size": 52648350
     }
   },
   "minVersions": {
