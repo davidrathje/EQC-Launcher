@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-18T21:00:21Z",
-  "seq": 284,
+  "issued": "2026-12-18T21:00:43Z",
+  "seq": 285,
   "latest": {
     "launcher": "5.03",
-    "client": "5.02"
+    "client": "5.03"
   },
   "notes": "Potions target you; no auto-self buffs; pet spells without a pet give 214",
   "assets": {
