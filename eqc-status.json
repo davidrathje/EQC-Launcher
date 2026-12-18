@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-18T01:06:26Z",
-  "seq": 283,
+  "issued": "2026-12-18T21:00:21Z",
+  "seq": 284,
   "latest": {
-    "launcher": "5.02",
+    "launcher": "5.03",
     "client": "5.02"
   },
-  "notes": "Lavastorm Mountains map fixed.",
+  "notes": "Potions target you; no auto-self buffs; pet spells without a pet give 214",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.02/EQC-5.02.apk",
-      "sha256": "b63fc7bfdeac1a710423f4cf3325ff6b217da780fa54cd5b26e1271b3a75b6ed",
-      "size": 46143947
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.03/EQC-5.03.apk",
+      "sha256": "38812c4ef9130f3d6c146c7ad83f900bafc42f7e96caa1f03093172fa4d572a2",
+      "size": 46144843
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.02/EQC-Launcher-Setup-5.02.exe",
-      "sha256": "e8cc6df66369fac8aff0d7373a83409b3fed4bcb27bbca580e0ae76822985f9c",
-      "size": 52750282
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.03/EQC-Launcher-Setup-5.03.exe",
+      "sha256": "2b2952c8849e8bc7a7efedad5ab00d6b29aa2cb6331b26af8572947a02450e75",
+      "size": 52746376
     }
   },
   "minVersions": {
