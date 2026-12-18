@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-18T01:06:07Z",
-  "seq": 282,
+  "issued": "2026-12-18T01:06:26Z",
+  "seq": 283,
   "latest": {
     "launcher": "5.02",
-    "client": "5.01"
+    "client": "5.02"
   },
   "notes": "Lavastorm Mountains map fixed.",
   "assets": {
