@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-18T21:00:43Z",
-  "seq": 285,
+  "issued": "2026-12-18T22:23:07Z",
+  "seq": 286,
   "latest": {
-    "launcher": "5.03",
+    "launcher": "5.04",
     "client": "5.03"
   },
-  "notes": "Potions target you; no auto-self buffs; pet spells without a pet give 214",
+  "notes": "Loot window keeps its skin width",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.03/EQC-5.03.apk",
-      "sha256": "38812c4ef9130f3d6c146c7ad83f900bafc42f7e96caa1f03093172fa4d572a2",
-      "size": 46144843
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.04/EQC-5.04.apk",
+      "sha256": "cdd7dacf5a8fd31ded51ee990804706f3f7744502aaf71731ebcf3051f8f9414",
+      "size": 46147131
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.03/EQC-Launcher-Setup-5.03.exe",
-      "sha256": "2b2952c8849e8bc7a7efedad5ab00d6b29aa2cb6331b26af8572947a02450e75",
-      "size": 52746376
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.04/EQC-Launcher-Setup-5.04.exe",
+      "sha256": "4cb860855f26433d1fea22ad6390f37f6753b051245c9e83c2f8bcea55375c3d",
+      "size": 52750265
     }
   },
   "minVersions": {
