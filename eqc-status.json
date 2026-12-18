@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-18T22:23:07Z",
-  "seq": 286,
+  "issued": "2026-12-18T22:23:28Z",
+  "seq": 287,
   "latest": {
     "launcher": "5.04",
-    "client": "5.03"
+    "client": "5.04"
   },
   "notes": "Loot window keeps its skin width",
   "assets": {
