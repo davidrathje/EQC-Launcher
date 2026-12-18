@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-17T23:18:56Z",
-  "seq": 280,
+  "issued": "2026-12-18T00:00:01Z",
+  "seq": 281,
   "latest": {
     "launcher": "5.01",
-    "client": "5.00"
+    "client": "5.01"
   },
   "notes": "The game window keeps its place.",
   "assets": {
