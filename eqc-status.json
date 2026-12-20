@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-18T22:23:28Z",
-  "seq": 287,
+  "issued": "2026-12-20T12:27:24Z",
+  "seq": 288,
   "latest": {
-    "launcher": "5.04",
+    "launcher": "5.05",
     "client": "5.04"
   },
-  "notes": "Loot window keeps its skin width",
+  "notes": "Underwater fog colour fixed; Flowers of Functionality cast on self",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.04/EQC-5.04.apk",
-      "sha256": "cdd7dacf5a8fd31ded51ee990804706f3f7744502aaf71731ebcf3051f8f9414",
-      "size": 46147131
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.05/EQC-5.05.apk",
+      "sha256": "2422905cfa4546dd02d68859b0a0c6a4dc9d2e0183cb46949e968ac3fc78e635",
+      "size": 46147195
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.04/EQC-Launcher-Setup-5.04.exe",
-      "sha256": "4cb860855f26433d1fea22ad6390f37f6753b051245c9e83c2f8bcea55375c3d",
-      "size": 52750265
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.05/EQC-Launcher-Setup-5.05.exe",
+      "sha256": "2ca4e752c50b2592dadd657f824454481d34290c77bfd466612b4196f6be17ed",
+      "size": 52750056
     }
   },
   "minVersions": {
