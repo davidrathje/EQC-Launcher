@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-22T20:35:38Z",
-  "seq": 290,
+  "issued": "2026-12-22T22:36:14Z",
+  "seq": 291,
   "latest": {
     "launcher": "5.06",
-    "client": "5.05"
+    "client": "5.06"
   },
   "notes": "Group-or-pet spells (Boon of the Garou) work on a charmed pet",
   "assets": {
