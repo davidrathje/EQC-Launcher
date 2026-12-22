@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-20T12:27:44Z",
-  "seq": 289,
+  "issued": "2026-12-22T20:35:38Z",
+  "seq": 290,
   "latest": {
-    "launcher": "5.05",
+    "launcher": "5.06",
     "client": "5.05"
   },
-  "notes": "Underwater fog colour fixed; Flowers of Functionality cast on self",
+  "notes": "Group-or-pet spells (Boon of the Garou) work on a charmed pet",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.05/EQC-5.05.apk",
-      "sha256": "2422905cfa4546dd02d68859b0a0c6a4dc9d2e0183cb46949e968ac3fc78e635",
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.06/EQC-5.06.apk",
+      "sha256": "eed0c6ae8d3dec6cf41a191b097208825aee2b5e188134defe0d11a008ea07fa",
       "size": 46147195
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.05/EQC-Launcher-Setup-5.05.exe",
-      "sha256": "2ca4e752c50b2592dadd657f824454481d34290c77bfd466612b4196f6be17ed",
-      "size": 52750056
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.06/EQC-Launcher-Setup-5.06.exe",
+      "sha256": "318db459a55e56b1e1def9f9b534bfdf8d5fbf790766c924d6db06ba22d0ad43",
+      "size": 52751220
     }
   },
   "minVersions": {
