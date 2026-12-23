@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-23T01:16:47Z",
-  "seq": 292,
+  "issued": "2026-12-23T01:17:12Z",
+  "seq": 293,
   "latest": {
     "launcher": "5.07",
-    "client": "5.06"
+    "client": "5.07"
   },
   "notes": "Bind Wound no longer sticks after an interruption; sitting pets show their attacks",
   "assets": {
