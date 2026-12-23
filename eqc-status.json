@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-22T22:36:14Z",
-  "seq": 291,
+  "issued": "2026-12-23T01:16:47Z",
+  "seq": 292,
   "latest": {
-    "launcher": "5.06",
+    "launcher": "5.07",
     "client": "5.06"
   },
-  "notes": "Group-or-pet spells (Boon of the Garou) work on a charmed pet",
+  "notes": "Bind Wound no longer sticks after an interruption; sitting pets show their attacks",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.06/EQC-5.06.apk",
-      "sha256": "eed0c6ae8d3dec6cf41a191b097208825aee2b5e188134defe0d11a008ea07fa",
-      "size": 46147195
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.07/EQC-5.07.apk",
+      "sha256": "43c75e9d371102dfd64fbd9c113cc6e112463a4d1aa07d689859ec2a94a16c3e",
+      "size": 46148699
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.06/EQC-Launcher-Setup-5.06.exe",
-      "sha256": "318db459a55e56b1e1def9f9b534bfdf8d5fbf790766c924d6db06ba22d0ad43",
-      "size": 52751220
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.07/EQC-Launcher-Setup-5.07.exe",
+      "sha256": "c8fc33788edfb457bd41207114ad99020f8d54948c4180e256a785f983e3c813",
+      "size": 52757170
     }
   },
   "minVersions": {
