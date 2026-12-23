@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-23T01:17:12Z",
-  "seq": 293,
+  "issued": "2026-12-23T21:38:47Z",
+  "seq": 294,
   "latest": {
-    "launcher": "5.07",
+    "launcher": "5.08",
     "client": "5.07"
   },
-  "notes": "Bind Wound no longer sticks after an interruption; sitting pets show their attacks",
+  "notes": "Login works again after the P99 patch of 2026-12-23. Install the new P99 files first; on phones, update the game files in the Launcher.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.07/EQC-5.07.apk",
-      "sha256": "43c75e9d371102dfd64fbd9c113cc6e112463a4d1aa07d689859ec2a94a16c3e",
-      "size": 46148699
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.08/EQC-5.08.apk",
+      "sha256": "b9de42e99c84f417a7e8b1973beb9038424373d3f96c91faa801f22cb9b07557",
+      "size": 46149547
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.07/EQC-Launcher-Setup-5.07.exe",
-      "sha256": "c8fc33788edfb457bd41207114ad99020f8d54948c4180e256a785f983e3c813",
-      "size": 52757170
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.08/EQC-Launcher-Setup-5.08.exe",
+      "sha256": "c32908afbc38d07b5076226f9b5ac1a60be212b01c71789f61071428d868e43c",
+      "size": 52751426
     }
   },
   "minVersions": {
