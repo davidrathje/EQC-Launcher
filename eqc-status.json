@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-24T23:43:12Z",
-  "seq": 298,
+  "issued": "2026-12-24T23:43:42Z",
+  "seq": 299,
   "latest": {
     "launcher": "5.10",
-    "client": "5.09"
+    "client": "5.10"
   },
   "notes": "Loot all puts your armour and weapons back on your character at once; your own hands show the primary and secondary weapons.",
   "assets": {
