@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-23T23:23:39Z",
-  "seq": 297,
+  "issued": "2026-12-24T23:43:12Z",
+  "seq": 298,
   "latest": {
-    "launcher": "5.09",
+    "launcher": "5.10",
     "client": "5.09"
   },
-  "notes": "Velious helms sit properly: hair, ears and hoods no longer stick out through them. Needs the P99 patch files of 2026-12-23.",
+  "notes": "Loot all puts your armour and weapons back on your character at once; your own hands show the primary and secondary weapons.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.09/EQC-5.09.apk",
-      "sha256": "e30661d8a4abd956eaebf6807c898991c2e3ad25a99aba9a7bb51182f04e4d7a",
-      "size": 46176315
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.10/EQC-5.10.apk",
+      "sha256": "fd56aebc30d6b3e64fafea16283236d3f75046a9d4a54ff13d0c666313cfd950",
+      "size": 46178331
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.09/EQC-Launcher-Setup-5.09.exe",
-      "sha256": "ecd586102a4920f44313e9377363b409b836588fa695e2b656221a7dc2e4c7ea",
-      "size": 52758426
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.10/EQC-Launcher-Setup-5.10.exe",
+      "sha256": "86517e43630243e00a436bf5bf846ef2194e7bfd14983f1c0c2fc64ecded7584",
+      "size": 52757215
     }
   },
   "minVersions": {
