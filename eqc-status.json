@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-24T23:43:42Z",
-  "seq": 299,
+  "issued": "2026-12-27T22:39:14Z",
+  "seq": 300,
   "latest": {
-    "launcher": "5.10",
+    "launcher": "5.11",
     "client": "5.10"
   },
-  "notes": "Loot all puts your armour and weapons back on your character at once; your own hands show the primary and secondary weapons.",
+  "notes": "Swapping a weapon by hand now shows it on your own character under an illusion such as Skeleton.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.10/EQC-5.10.apk",
-      "sha256": "fd56aebc30d6b3e64fafea16283236d3f75046a9d4a54ff13d0c666313cfd950",
-      "size": 46178331
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.11/EQC-5.11.apk",
+      "sha256": "8aca2a435426fa3ac112f6f0ef5549ba50f2ab534c4046aa3ead09847e75eb24",
+      "size": 46178539
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.10/EQC-Launcher-Setup-5.10.exe",
-      "sha256": "86517e43630243e00a436bf5bf846ef2194e7bfd14983f1c0c2fc64ecded7584",
-      "size": 52757215
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.11/EQC-Launcher-Setup-5.11.exe",
+      "sha256": "96fb8175d55555c73a9088cbe0373248609f734df6269ed20fbbfc663b7a75eb",
+      "size": 52756962
     }
   },
   "minVersions": {
