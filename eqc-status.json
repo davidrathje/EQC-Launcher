@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-27T22:39:14Z",
-  "seq": 300,
+  "issued": "2026-12-27T22:39:41Z",
+  "seq": 301,
   "latest": {
     "launcher": "5.11",
-    "client": "5.10"
+    "client": "5.11"
   },
   "notes": "Swapping a weapon by hand now shows it on your own character under an illusion such as Skeleton.",
   "assets": {
