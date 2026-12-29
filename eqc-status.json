@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-27T22:39:41Z",
-  "seq": 301,
+  "issued": "2026-12-29T22:15:26Z",
+  "seq": 302,
   "latest": {
-    "launcher": "5.11",
+    "launcher": "5.12",
     "client": "5.11"
   },
-  "notes": "Swapping a weapon by hand now shows it on your own character under an illusion such as Skeleton.",
+  "notes": "Lifts carry you when standing still, Paineel teleport pad fixed, Bard /melody plays every song in turn",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.11/EQC-5.11.apk",
-      "sha256": "8aca2a435426fa3ac112f6f0ef5549ba50f2ab534c4046aa3ead09847e75eb24",
-      "size": 46178539
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.12/EQC-5.12.apk",
+      "sha256": "db3b64b96699605524da3ad9364506c45ca188ec7a9bcf14e96b9da624eef85e",
+      "size": 46184491
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.11/EQC-Launcher-Setup-5.11.exe",
-      "sha256": "96fb8175d55555c73a9088cbe0373248609f734df6269ed20fbbfc663b7a75eb",
-      "size": 52756962
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.12/EQC-Launcher-Setup-5.12.exe",
+      "sha256": "d7ea4c72055f5114681c39bb7312a58b879e70c3622b01ecf51c342093d35b4c",
+      "size": 52762534
     }
   },
   "minVersions": {
