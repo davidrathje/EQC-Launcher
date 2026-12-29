@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-29T22:15:26Z",
-  "seq": 302,
+  "issued": "2026-12-29T22:16:01Z",
+  "seq": 303,
   "latest": {
     "launcher": "5.12",
-    "client": "5.11"
+    "client": "5.12"
   },
   "notes": "Lifts carry you when standing still, Paineel teleport pad fixed, Bard /melody plays every song in turn",
   "assets": {
