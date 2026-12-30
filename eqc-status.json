@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-30T00:02:52Z",
-  "seq": 305,
+  "issued": "2026-12-30T13:11:59Z",
+  "seq": 306,
   "latest": {
-    "launcher": "5.13",
+    "launcher": "5.14",
     "client": "5.13"
   },
-  "notes": "Doors no longer trap you or push you into the wall when you stand in their way",
+  "notes": "Maintenance update; no change to the standard client.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.13/EQC-5.13.apk",
-      "sha256": "46584cdbd5d98dbbb8ced17a3a3b59470a22139e9b9546128d000c197d067d6e",
-      "size": 46186187
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.14/EQC-5.14.apk",
+      "sha256": "e9066b9b489053f5747f338c8e62c4ace7aa93d252eb9cffd172781c94d860b9",
+      "size": 46186251
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.13/EQC-Launcher-Setup-5.13.exe",
-      "sha256": "37addac26c0825dd9100bf981f926f1977faac8f0533de306954a9998d496c9f",
-      "size": 52760184
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.14/EQC-Launcher-Setup-5.14.exe",
+      "sha256": "61343d8c5a9a030cf01d88b143c0b2b3bae8552290259636cc3480238989247f",
+      "size": 52763568
     }
   },
   "minVersions": {
