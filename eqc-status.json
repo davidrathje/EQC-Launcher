@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-30T19:48:27Z",
-  "seq": 308,
+  "issued": "2026-12-30T20:05:25Z",
+  "seq": 309,
   "latest": {
     "launcher": "5.15",
-    "client": "5.14"
+    "client": "5.15"
   },
   "notes": "Target: Cycle through NPCs no longer picks another player's charmed pet when that player is out of view.",
   "assets": {
