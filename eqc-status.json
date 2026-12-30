@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-29T22:16:01Z",
-  "seq": 303,
+  "issued": "2026-12-30T00:02:24Z",
+  "seq": 304,
   "latest": {
-    "launcher": "5.12",
+    "launcher": "5.13",
     "client": "5.12"
   },
-  "notes": "Lifts carry you when standing still, Paineel teleport pad fixed, Bard /melody plays every song in turn",
+  "notes": "Doors no longer trap you or push you into the wall when you stand in their way",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.12/EQC-5.12.apk",
-      "sha256": "db3b64b96699605524da3ad9364506c45ca188ec7a9bcf14e96b9da624eef85e",
-      "size": 46184491
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.13/EQC-5.13.apk",
+      "sha256": "46584cdbd5d98dbbb8ced17a3a3b59470a22139e9b9546128d000c197d067d6e",
+      "size": 46186187
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.12/EQC-Launcher-Setup-5.12.exe",
-      "sha256": "d7ea4c72055f5114681c39bb7312a58b879e70c3622b01ecf51c342093d35b4c",
-      "size": 52762534
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.13/EQC-Launcher-Setup-5.13.exe",
+      "sha256": "37addac26c0825dd9100bf981f926f1977faac8f0533de306954a9998d496c9f",
+      "size": 52760184
     }
   },
   "minVersions": {
