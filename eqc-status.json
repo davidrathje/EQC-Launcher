@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-30T13:12:40Z",
-  "seq": 307,
+  "issued": "2026-12-30T19:48:27Z",
+  "seq": 308,
   "latest": {
-    "launcher": "5.14",
+    "launcher": "5.15",
     "client": "5.14"
   },
-  "notes": "Maintenance update; no change to the standard client.",
+  "notes": "Target: Cycle through NPCs no longer picks another player's charmed pet when that player is out of view.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.14/EQC-5.14.apk",
-      "sha256": "e9066b9b489053f5747f338c8e62c4ace7aa93d252eb9cffd172781c94d860b9",
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.15/EQC-5.15.apk",
+      "sha256": "0535a1a7cda1fe0844659c77ed6bf20be76c4e196384abf2a3ddd6aae67ce281",
       "size": 46186251
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.14/EQC-Launcher-Setup-5.14.exe",
-      "sha256": "61343d8c5a9a030cf01d88b143c0b2b3bae8552290259636cc3480238989247f",
-      "size": 52763568
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.15/EQC-Launcher-Setup-5.15.exe",
+      "sha256": "7dab792dcf5f25b15c7dbfb3e5b4a4fef4de3fa0f8407963f613f0abd3e27eb0",
+      "size": 52766095
     }
   },
   "minVersions": {
