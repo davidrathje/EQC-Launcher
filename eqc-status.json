@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-30T00:02:24Z",
-  "seq": 304,
+  "issued": "2026-12-30T00:02:52Z",
+  "seq": 305,
   "latest": {
     "launcher": "5.13",
-    "client": "5.12"
+    "client": "5.13"
   },
   "notes": "Doors no longer trap you or push you into the wall when you stand in their way",
   "assets": {
