@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-31T21:46:59Z",
-  "seq": 310,
+  "issued": "2026-12-31T21:47:26Z",
+  "seq": 311,
   "latest": {
     "launcher": "5.16",
-    "client": "5.15"
+    "client": "5.16"
   },
   "notes": "Floating combat text fixes, map filter paste and long lists, charm owner from spawn updates",
   "assets": {
