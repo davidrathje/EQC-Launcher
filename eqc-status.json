@@ -2,11 +2,11 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2027-01-01T12:41:38Z",
-  "seq": 314,
+  "issued": "2027-01-01T12:42:01Z",
+  "seq": 315,
   "latest": {
     "launcher": "5.18",
-    "client": "5.17"
+    "client": "5.18"
   },
   "notes": "Spell messages: no more lines without a name; spell messages with no caster are printed, as the original.",
   "assets": {
