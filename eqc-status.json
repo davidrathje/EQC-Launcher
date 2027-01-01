@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2026-12-31T21:47:26Z",
-  "seq": 311,
+  "issued": "2027-01-01T10:01:47Z",
+  "seq": 312,
   "latest": {
-    "launcher": "5.16",
+    "launcher": "5.17",
     "client": "5.16"
   },
-  "notes": "Floating combat text fixes, map filter paste and long lists, charm owner from spawn updates",
+  "notes": "Maintenance update; no change to the standard client.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.16/EQC-5.16.apk",
-      "sha256": "80bca6bb7d390b8baea9400fff775ce20782f00e1def592756d03d5cce173076",
-      "size": 46209499
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.17/EQC-5.17.apk",
+      "sha256": "2e383572b446259e37b8294b877e9790f75649c6d31cbeb1f38a88743f58331d",
+      "size": 46342827
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.16/EQC-Launcher-Setup-5.16.exe",
-      "sha256": "1eb8925be9f480e9298d2c1b7c836e7bb1b808b3cc39c55d85be91e10f1fa665",
-      "size": 52766935
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.17/EQC-Launcher-Setup-5.17.exe",
+      "sha256": "bdddd4538599f4f9cb9c022491b266b7370b22e629ec101d7a15c20f78a179f0",
+      "size": 52793034
     }
   },
   "minVersions": {
