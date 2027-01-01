@@ -2,23 +2,23 @@
   "v": 1,
   "enabled": true,
   "message": "This version is no longer supported. Download the latest EQC from https://github.com/davidrathje/EQC-Launcher/releases",
-  "issued": "2027-01-01T12:42:01Z",
-  "seq": 315,
+  "issued": "2027-01-01T14:02:30Z",
+  "seq": 316,
   "latest": {
-    "launcher": "5.18",
+    "launcher": "5.19",
     "client": "5.18"
   },
-  "notes": "Spell messages: no more lines without a name; spell messages with no caster are printed, as the original.",
+  "notes": "Maintenance update; no change to the standard client.",
   "assets": {
     "android": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.18/EQC-5.18.apk",
-      "sha256": "e00677f646810a983630392b6477282af60396304fbd00f1c7268c026a98de6b",
-      "size": 46343019
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/android-v5.19/EQC-5.19.apk",
+      "sha256": "dd2c45b1e4abc2b7c338ae115ef568b87aefd9fcd1989bf72498450001998eef",
+      "size": 46347659
     },
     "launcher-windows-x64": {
-      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.18/EQC-Launcher-Setup-5.18.exe",
-      "sha256": "4e84761167f049fe915a8a7accdf861f28e61efb7931eac9cd6815653bf90d72",
-      "size": 52792539
+      "url": "https://github.com/davidrathje/EQC-Launcher/releases/download/v5.19/EQC-Launcher-Setup-5.19.exe",
+      "sha256": "835cdab14d9fd801c83c746f9c2d210ecd44902770b2e5deee5d7c6a1fe84c9e",
+      "size": 52791202
     }
   },
   "minVersions": {
